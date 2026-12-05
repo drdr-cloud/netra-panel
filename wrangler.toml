@@ -1,7 +1,12 @@
 name = "netra-panel"
 compatibility_date = "2026-12-01"
+compatibility_flags = ["nodejs_compat"]
 main = "worker.js"
 
 [[kv_namespaces]]
 binding = "kv"
 id = "e5e4006d907445ce8a15875b5343ed00"
+
+
+
+
